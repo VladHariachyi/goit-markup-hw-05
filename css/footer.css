@@ -1,0 +1,44 @@
+.page-footer {
+  padding: 100px 0;
+  background-color: var(--navy-blue-color);
+}
+
+.page-footer .container {
+  display: flex;
+}
+
+.page-footer .brand {
+  width: 264px;
+}
+
+.page-footer .brand__logo {
+  color: var(--cloud-bg);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.page-footer .brand__description {
+  color: var(--cloud-bg);
+  letter-spacing: inherit;
+}
+
+.page-footer .social-media {
+  margin-left: 120px;
+  width: 208px;
+}
+
+.page-footer .social-media__title {
+  color: var(--white-color);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.page-footer .social-networks {
+  gap: 16px;
+}
+
+.page-footer .social-networks .social-network__link:hover,
+.page-footer .social-networks .social-network__link:focus,
+.page-footer .social-networks .social-network__link:active {
+  background-color: var(--green-color);
+}
