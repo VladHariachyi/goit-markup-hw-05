@@ -27,7 +27,8 @@
   width: 208px;
 }
 
-.page-footer .social-media__title {
+.page-footer .social-media__title,
+.page-footer .subscribe-form__title {
   color: var(--white-color);
   margin-bottom: 16px;
   font-weight: 500;
@@ -40,5 +41,50 @@
 .page-footer .social-networks .social-network__link:hover,
 .page-footer .social-networks .social-network__link:focus,
 .page-footer .social-networks .social-network__link:active {
+  background-color: var(--green-color);
+}
+
+.page-footer .subscribe {
+  margin-left: 83px;
+}
+
+.page-footer .subscribe .subscribe-form__info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page-footer .subscribe .subscribe-form__info > div {
+  display: flex;
+  gap: 24px;
+}
+
+.page-footer .subscribe .subscribe-form__info .form-field {
+  width: 264px;
+  background-color: var(--navy-blue-color);
+  border-color: var(--white-color);
+  color: var(--white-color);
+  padding: 8px 16px;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-footer .subscribe .subscribe-form__info .form-field::placeholder {
+  color: var(--white-color);
+}
+
+.page-footer .subscribe .subscribe-form__info .primary-btn {
+  height: 40px;
+  padding: 8px 24px;
+}
+
+.page-footer .subscribe .subscribe-form__info .form-field:hover,
+.page-footer .subscribe .subscribe-form__info .form-field:focus,
+.page-footer .subscribe .subscribe-form__info .form-field:active {
+  border-color: var(--green-color);
+}
+
+.page-footer .subscribe .subscribe-form__info .primary-btn:hover,
+.page-footer .subscribe .subscribe-form__info .primary-btn:focus,
+.page-footer .subscribe .subscribe-form__info .primary-btn:active {
   background-color: var(--green-color);
 }

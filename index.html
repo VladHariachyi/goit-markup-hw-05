@@ -675,8 +675,145 @@
             </li>
           </ul>
         </div>
+
+        <div class="subscribe">
+          <form name="subscribe-form">
+            <fieldset class="subscribe-form__info">
+              <legend class="subscribe-form__title">Subscribe</legend>
+
+              <div>
+                <input
+                  class="form-field"
+                  type="email"
+                  name="email"
+                  placeholder="E-mail"
+                />
+
+                <button type="submit" class="primary-btn" required>
+                  Subscribe
+
+                  <svg class="primary-btn__icon" height="24" width="20">
+                    <use href="./images/icons.svg#icon-telegram" />
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+          </form>
+        </div>
       </div>
     </footer>
     <!-- #endregion Page footer -->
+
+    <!-- to trigger modal use class:  "modal--is-open"  -->
+    <div class="modal">
+      <div class="modal__container">
+        <div class="modal-header">
+          <button type="button" class="modal-hedaer__close-btn">
+            <svg height="8" width="8">
+              <use href="./images/icons.svg#icon-close" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-content">
+          <form name="contact" class="modal-form">
+            <fieldset class="modal-form__contact-info">
+              <legend class="modal-form__title">
+                Leave your contacts and we will call you back
+              </legend>
+
+              <div class="form-field-wrapper">
+                <label class="field-label">
+                  Name
+
+                  <input
+                    class="form-field"
+                    type="text"
+                    name="name"
+                    placeholder="John Doe"
+                    required
+                  />
+
+                  <svg class="form-field-icon" height="12" width="12">
+                    <use href="./images/icons.svg#icon-person" />
+                  </svg>
+                </label>
+              </div>
+
+              <div class="form-field-wrapper">
+                <label class="field-label">
+                  Phone
+                  <input
+                    class="form-field"
+                    type="tel"
+                    name="phone"
+                    placeholder="80931111222"
+                    required
+                  />
+
+                  <svg class="form-field-icon" height="13" width="13">
+                    <use href="./images/icons.svg#icon-phone" />
+                  </svg>
+                </label>
+              </div>
+
+              <div class="form-field-wrapper">
+                <label class="field-label">
+                  Email
+                  <input
+                    class="form-field"
+                    type="email"
+                    name="email"
+                    placeholder="johndoe@gmail.com"
+                  />
+
+                  <svg class="form-field-icon" height="15" width="12">
+                    <use href="./images/icons.svg#icon-email" />
+                  </svg>
+                </label>
+              </div>
+
+              <label class="field-label">
+                Comment
+                <textarea
+                  class="form-field"
+                  type="email"
+                  name="email"
+                  placeholder="Text input"
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset class="modal-form__terms-and-conditions">
+              <div class="form-checkbox">
+                <input
+                  id="terms-and-conditions"
+                  class="form-checkbox__input sr-only"
+                  type="checkbox"
+                  name="terms-and-conditions"
+                />
+
+                <label for="terms-and-conditions" class="field-label">
+                  <span class="form-checkbox__view">
+                    <svg class="form-checkbox__icon" height="10" width="8">
+                      <use href="./images/icons.svg#icon-checked" />
+                    </svg>
+                  </span>
+
+                  <span>
+                    I accept the terms and conditions of the
+                    <a href="http://google.com" target="_blank"
+                      >Privacy Policy</a
+                    >
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="primary-btn" required>Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
